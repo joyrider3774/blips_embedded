@@ -6,9 +6,9 @@ Blips is a remake of the dos bips game made by Bryant Brownell, its a sokoban st
 ## Screenshots
 The browser build, at twice the game's own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Blips title screen](metadata/screenshots/title.png) | ![Blips in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Blips title screen](metadata/screenshots/title.png) | ![Blips in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Blips box art" width="256"> |
 
 ## Game Features:
 - 4 level packs from the original Bips games with 69 levels (Bips, Bips Gold, Bips Platinum and Bips Gold 2 Players)
