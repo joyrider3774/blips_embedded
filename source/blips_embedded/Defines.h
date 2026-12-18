@@ -158,7 +158,7 @@
 //pack takes in flash). All of them unless the device header or the build picks fewer; a
 //pack that is left out takes no flash and is not offered in the game
 #define LP_bips_1              (1ul <<  0)    //bips_1.bip                5937 bytes
-#define LP_bips_2              (1ul <<  1)    //bips_2.bip                6882 bytes
+#define LP_bips_2              (1ul <<  1)    //bips_2.bip                6895 bytes
 #define LP_bips_gold           (1ul <<  2)    //bips_gold.bip             4588 bytes
 #define LP_bips_gold_2_players (1ul <<  3)    //bips_gold_2_players.bip   4608 bytes
 #define LP_bips_platinum_1     (1ul <<  4)    //bips_platinum_1.bip       5921 bytes
