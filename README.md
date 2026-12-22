@@ -10,6 +10,11 @@ The browser build, at twice the game's own 128x128:
 | --- | --- | --- |
 | ![Blips title screen](metadata/screenshots/title.png) | ![Blips in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Blips box art" width="256"> |
 
+## Gameplay video
+[metadata/video/gameplay.mp4](metadata/video/gameplay.mp4) shows level 1 of the first pack being solved, with sound. It was recorded
+from the [Mote port](https://github.com/joyrider3774/mote_games/tree/master/blips) of Blips for the Thumby Color, in
+Mote Studio's emulator, at 512x512 (four times the game's 128x128).
+
 ## Game Features:
 - 4 level packs from the original Bips games with 69 levels (Bips, Bips Gold, Bips Platinum and Bips Gold 2 Players)
 - Adapted graphics over original gp2x game
